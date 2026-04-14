@@ -1,0 +1,401 @@
+/* --- Google Fonts --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Lato:wght@400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f3f3f3; /* Light grey background like Amazon */
+  overflow-x: hidden;
+}
+
+/* --- Amazon-Style Professional Navbar --- */
+.amazon-navbar {
+  background-color: #131921;
+  color: white;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-top {
+  display: flex;
+  align-items: center;
+  padding: 5px 20px;
+  height: 60px;
+  gap: 20px;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  cursor: pointer;
+  min-width: 200px;
+}
+
+.amazon-logo {
+  font-weight: 700;
+  font-size: 20px;
+  white-space: nowrap;
+}
+
+.nav-location {
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+}
+
+.loc-text {
+  display: flex;
+  flex-direction: column;
+  margin-left: 5px;
+}
+
+.loc-line1 { color: #ccc; }
+.loc-line2 { font-weight: bold; white-space: nowrap; }
+
+/* Search Bar Stretch Logic */
+.nav-fill {
+  flex: 1;
+  display: flex;
+  height: 40px;
+}
+
+.premium-search-bar {
+  display: flex;
+  width: 100%;
+  background: white;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.search-category {
+  background: #f3f3f3;
+  color: #555;
+  padding: 0 15px;
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+  border-right: 1px solid #ddd;
+}
+
+.search-input-field {
+  flex: 1;
+  border: none;
+  padding: 0 15px;
+  outline: none;
+  font-size: 14px;
+}
+
+.premium-search-btn {
+  background-color: #15803d;
+  color: white;
+  border: none;
+  padding: 0 20px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.premium-search-btn:hover {
+  background-color: #166534;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-width: 250px;
+  justify-content: flex-end;
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.line2 { font-weight: bold; font-size: 14px; }
+
+.nav-cart {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.cart-count-badge {
+  position: absolute;
+  top: -12px;
+  left: 12px;
+  background-color: #f08804;
+  color: #131921;
+  font-weight: bold;
+  border-radius: 50%;
+  padding: 0 6px;
+  font-size: 14px;
+}
+
+/* --- Amazon Bottom Nav Strip Fix --- */
+.nav-bottom {
+  background-color: #232f3e;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  padding: 0 15px;
+  width: 100%;
+}
+
+.nav-bottom ul {
+  display: flex;
+  list-style: none;
+  gap: 5px; /* Thoda kam gap taaki box saaf dikhe */
+  margin: 0;
+  padding: 0;
+}
+
+.nav-bottom li {
+  font-size: 14px;
+  color: white;
+  cursor: pointer;
+  padding: 6px 10px; /* Padding for the box feel */
+  border: 1px solid transparent; /* Pehle se border rakho taaki jump na kare */
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+}
+
+/* Hover karne par Box type border banna */
+.nav-bottom li:hover {
+  border: 1px solid white; /* Amazon style white box */
+  border-radius: 2px;
+}
+
+/* Right Side Promo Banner ko corner mein bhejne ke liye */
+.nav-promo-banner {
+  margin-left: auto; /* Isse ye ekdum right side chala jayega */
+  font-weight: 700;
+  font-size: 13px;
+  color: white;
+  padding-right: 15px;
+  cursor: pointer;
+}
+
+.nav-promo-banner:hover {
+  text-decoration: underline; /* Promo par underline acchi lagti hai */
+}
+/* --- Hero Slider Section --- */
+.hero-section {
+  width: 100vw;
+  height: 80vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  transition: background-image 0.8s ease-in-out;
+}
+
+.hero-content h1 { font-size: 3.5rem; margin-bottom: 10px; }
+.hero-content p { font-size: 1.5rem; margin-bottom: 30px; }
+
+.shop-now-btn {
+  background-color: #f08804;
+  color: white;
+  border: none;
+  padding: 15px 40px;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.shop-now-btn:hover { background-color: #e47911; }
+
+/* --- About Us Section --- */
+.about-container {
+  padding: 80px 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.about-title { color: #15803d; font-size: 2.5rem; margin-bottom: 30px; }
+.about-text {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #444;
+  text-align: justify;
+  margin-bottom: 20px;
+  font-family: 'Lato', sans-serif;
+}
+
+/* --- Product Grid Styling --- */
+.product-grid-container { padding: 40px 20px; background: white; }
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.product-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.product-card:hover { box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+.product-image { width: 100%; height: 200px; object-fit: cover; border-radius: 5px; }
+.product-name { margin: 10px 0; color: #333; }
+.product-price { font-weight: bold; color: #B12704; font-size: 1.2rem; }
+
+.add-to-cart-btn {
+  background-color: #ffd814;
+  border: 1px solid #fcd200;
+  color: #111;
+  padding: 8px 0;
+  width: 100%;
+  border-radius: 20px;
+  margin-top: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.add-to-cart-btn.disabled { background-color: #ddd; cursor: not-allowed; border: none; }
+
+/* --- Footer --- */
+/* --- Classic Simple Footer --- */
+.footer-classic {
+  background-color: #131921; /* Navbar jaisa dark color */
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+  width: 100vw;
+  margin-top: 50px;
+  border-top: 2px solid #15803d; /* Green line for nursery touch */
+}
+
+.footer-container p {
+  margin: 5px 0;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.dev-name {
+  color: #f08804; /* Amazon Orange color for your name */
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.dev-credit span { color: #f08804; font-weight: bold; }
+/* Paradise Nursery Theme */
+.main-container {
+    padding: 40px;
+    background-color: #f4f7f6; /* Halka grey background */
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.title {
+    text-align: center;
+    color: #2e7d32; /* Dark Green */
+    margin-bottom: 30px;
+    font-size: 2.8rem;
+    font-weight: bold;
+}
+
+.category-title {
+    color: #333;
+    border-bottom: 3px solid #4caf50;
+    display: inline-block;
+    margin-bottom: 25px;
+    padding-bottom: 5px;
+}
+
+.grid {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.plant-card {
+    background-color: #ffffff;
+    border-radius: 15px;
+    width: 300px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+    border: 1px solid #eee;
+}
+
+/* Card par mouse le jaane par effect */
+.plant-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+}
+
+.plant-image {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.plant-content {
+    padding: 20px;
+    text-align: center;
+}
+
+.plant-name {
+    font-size: 1.4rem;
+    margin-bottom: 8px;
+    color: #1b5e20;
+}
+
+.plant-desc {
+    font-size: 0.95rem;
+    color: #555;
+    height: 45px;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.price {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.add-to-cart-btn {
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    width: 100%;
+    transition: background 0.3s;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #2e7d32;
+}
